@@ -1,0 +1,246 @@
+body {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  margin: 0;
+  background-color: #f4f7fb;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+a {
+  color: #00a8cc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #007b9e;
+}
+
+h1 {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #1c0b80;
+  margin-top: 0;
+}
+ h2, h3 {
+  font-family: "Trebuchet MS", sans-serif;
+  color: #243b55;
+  margin-top: 0;
+}
+
+header {
+  background: linear-gradient(135deg, #1a5c9b, #50dcff);
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  padding: 3rem 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 2.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+header .lead {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.navbar {
+  background-color: #ffffff;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  display: inline-block;
+  margin: 0;
+}
+
+.navbar a {
+  display: inline-block;
+  padding: 1rem 1.5rem;
+  color: #243b55;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: #4cc9f0;
+  color: #14213d;
+}
+
+.post {
+  max-width: 900px;
+  margin: 3rem auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+.post-header {
+  text-align: center;
+}
+
+.post-header h3 {
+  font-size: 1.8rem;
+  color: #14213d;
+  margin-bottom: 1rem;
+}
+
+.post-header img {
+  border-radius: 12px;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.subtitulo {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.5rem;
+}
+
+.post-body {
+  margin-top: 1.5rem;
+  text-align: justify;
+}
+.post-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+.post-body td {
+  padding: 5px;
+  text-align: center;
+  vertical-align: middle;
+  border: none;
+}
+.post-body img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+.post-body img:hover {
+  transform: scale(1.03);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+th, td {
+  padding: 0.75rem;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+th {
+  background-color: #14213d;
+  color: white;
+  text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+  background-color: #f5f7ff;
+}
+
+footer {
+  background-color: #14213d;
+  color: white;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  margin-top: 4rem;
+}
+
+footer h4 {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #ffffff;
+  margin-top: 0;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+footer form {
+  display: inline-block;
+  background-color: #3a0ca3;
+  padding: 1.8rem 2.2rem;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+fieldset {
+  border: none;
+}
+
+label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+input[type="text"],
+input[type="email"] {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  margin-top: 0.4rem;
+  background-color: #ffffff;
+  color: #333;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.submitbutton {
+  background-color: #14213d;
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 1.6rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+.submitbutton:hover {
+  background-color: #4895ef;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .navbar a {
+    padding: 0.8rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .post {
+    padding: 1.5rem;
+  }
+
+  footer form {
+    width: 90%;
+  }
+}
